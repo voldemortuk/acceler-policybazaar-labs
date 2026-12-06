@@ -7,7 +7,7 @@ These guides turn the Context Management lesson into hands on practice you can r
 - This demo folder open in your terminal. Launch Claude Code from here:
 
 ```bash
-cd pb-day1-code-demo/2-context-management
+cd pb-day1-code-demo/01-context-management
 claude
 ```
 

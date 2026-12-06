@@ -37,7 +37,7 @@ This demo does not include a build or execution step for the TypeScript. The fil
 
 ```bash
 git clone https://github.com/voldemortuk/acceler-policybazaar-labs.git
-cd acceler-policybazaar-labs/pb-day1-code-demo/2-context-management
+cd acceler-policybazaar-labs/pb-day1-code-demo/01-context-management
 ```
 
 2. Launch Claude Code from the project folder:

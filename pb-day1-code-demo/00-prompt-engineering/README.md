@@ -120,7 +120,7 @@ Follow these in order. **The order matters** — in particular, add your `.env` 
 
 ```bash
 git clone https://github.com/voldemortuk/acceler-policybazaar-labs.git
-cd acceler-policybazaar-labs/pb-day1-code-demo/1-prompt-engineering
+cd acceler-policybazaar-labs/pb-day1-code-demo/00-prompt-engineering
 ```
 
 #### Step 2 — Install Deno
