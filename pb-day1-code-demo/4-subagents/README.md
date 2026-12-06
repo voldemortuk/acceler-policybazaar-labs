@@ -66,8 +66,8 @@ read and reason about.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/ANI-IN/claude-code-subagents-demo.git
-   cd claude-code-subagents-demo
+   git clone https://github.com/voldemortuk/acceler-policybazaar-labs.git
+   cd acceler-policybazaar-labs/pb-day1-code-demo/4-subagents
    ```
 
 2. Open the project in Claude Code so it can see the source files and the
@@ -83,7 +83,7 @@ tasks to them, not to run an application.
 ## Project Structure
 
 ```text
-claude-code-subagents-demo/
+4-subagents/
 ├── README.md                         This file.
 ├── Subagents.docx                    The full lesson: concepts and walkthrough.
 ├── .gitignore                        Ignores operating system and editor noise.

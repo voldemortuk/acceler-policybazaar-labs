@@ -67,8 +67,8 @@ No build step is required. The demo is driven entirely through a Claude Code ses
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/ANI-IN/claude-md-demo.git
-   cd claude-md-demo
+   git clone https://github.com/voldemortuk/acceler-policybazaar-labs.git
+   cd acceler-policybazaar-labs/pb-day1-code-demo/3-claude-md
    ```
 
 2. Confirm Claude Code is available:
@@ -83,7 +83,7 @@ lesson, so there is no package to install and no server to start.
 ## Project Structure
 
 ```
-claude-md-demo/
+3-claude-md/
 ├── CLAUDE.md                       Project memory file that Claude loads each session
 ├── INSTRUCTIONS.md                 Condensed hands on walkthrough of the demo
 ├── README.md                       This file

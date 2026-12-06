@@ -52,8 +52,8 @@ correct it.
 Clone the repository and move into it:
 
 ```bash
-git clone https://github.com/ANI-IN/claude-code-skill-demo.git
-cd claude-code-skill-demo
+git clone https://github.com/voldemortuk/acceler-policybazaar-labs.git
+cd acceler-policybazaar-labs/pb-day1-code-demo/5-skills
 ```
 
 No package installation or build step is required. The demo is plain files.
@@ -61,7 +61,7 @@ No package installation or build step is required. The demo is plain files.
 ## Project Structure
 
 ```text
-claude-code-skill-demo/
+5-skills/
 ├── cameraClient.ts     # Sample camera module with planted vulnerabilities (the review target)
 ├── INSTRUCTIONS.md     # The lesson in Markdown: Build Your First Claude Code Skill
 ├── Skills.docx         # The full Skills guide plus the demo walkthrough (source lesson)

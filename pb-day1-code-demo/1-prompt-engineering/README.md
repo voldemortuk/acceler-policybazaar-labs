@@ -119,8 +119,8 @@ Follow these in order. **The order matters** — in particular, add your `.env` 
 #### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/ANI-IN/prompt-eng-interactive-tutorial.git
-cd prompt-eng-interactive-tutorial
+git clone https://github.com/voldemortuk/acceler-policybazaar-labs.git
+cd acceler-policybazaar-labs/pb-day1-code-demo/1-prompt-engineering
 ```
 
 #### Step 2 — Install Deno

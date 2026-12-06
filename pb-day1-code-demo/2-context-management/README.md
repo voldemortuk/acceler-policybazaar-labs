@@ -36,8 +36,8 @@ This demo does not include a build or execution step for the TypeScript. The fil
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/ANI-IN/claude-code-context-management.git
-cd claude-code-context-management
+git clone https://github.com/voldemortuk/acceler-policybazaar-labs.git
+cd acceler-policybazaar-labs/pb-day1-code-demo/2-context-management
 ```
 
 2. Launch Claude Code from the project folder:
